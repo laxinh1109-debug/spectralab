@@ -1,0 +1,9 @@
+SciPy 1.17.0 scikit-learn 1.8.0 NumPy 2.3.5
+ALS n=301 lambda=1000 p=0.01: 9 iterations, converged=True, max error 3.59e-12
+ALS n=501 lambda=100000 p=0.03: 6 iterations, converged=True, max error 1.56e-10
+ALS n=701 lambda=1e+07 p=0.1: 4 iterations, converged=True, max error 1.71e-09
+SG max error 1.91e-14; 269 peaks, prominence max error 0, width max error 1.14e-13; ALS max error 1.71e-09
+PCA variance max error 1.4210854715202004e-13
+K-means inertia absolute error 1.3322676295501878e-15 identical assignments; integration passed
+20,000 point processing: {'ms': 149.503779, 'n': 20000, 'als': {'iterations': 8, 'delta': 0, 'converged': True}}
+Independent benchmark passed.
