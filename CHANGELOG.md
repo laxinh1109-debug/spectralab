@@ -15,3 +15,8 @@
 - Scale Pearson inputs to avoid overflow/underflow with extreme but supported intensities.
 - Reject unspecified modality and whitespace-only metadata in compatibility checks.
 - Added five regression checks; rebuilt the standalone artifact without altering interface markup or styling.
+
+## 0.5 — workbench redesign, 2026-12-24
+- Move the spectrum plot above processing controls; separate analysis and export actions.
+- Improve typography, contrast, spacing, desktop navigation and narrow-screen layout.
+- Preserve all input/control IDs and numerical JavaScript. All 48 unit assertions pass.
